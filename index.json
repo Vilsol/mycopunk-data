@@ -1,7 +1,16 @@
 {
-  "latest": "v2.0.5",
+  "latest": "v2.0.6",
   "schema": "/schema/data.schema.json",
   "versions": [
+    {
+      "version": "v2.0.6",
+      "buildId": "26930322",
+      "dumpedAt": "2026-11-26T01:24:28Z",
+      "dumperCommit": "0236d81",
+      "size": 683492,
+      "sha256": "7f1378ecfbe417e9e3d2594e85959b420184eced358c15a06b6b7f9022be3f61",
+      "steamManifestId": "4576357206214087453"
+    },
     {
       "version": "v2.0.5",
       "buildId": "26548066",
